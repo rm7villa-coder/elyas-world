@@ -1,0 +1,5 @@
+EL YAS'S LITTLE WORLD – THE LITTLE FARM
+A self-contained browser game. No dependencies, advertisements, accounts or tracking.
+Open index.html in a desktop browser or upload the contents of this folder to any static HTTPS host (e.g. GitHub Pages). Once hosted, open the URL on a phone and use Add to Home Screen. The included service worker caches the game after its first successful online load. iOS and Android install behavior varies.
+Arabic is the default; choose English from the opening panel or the top right button. Start a 3-minute, 5-minute or free-play session. Tap an object or ground to walk to it; hold arrow buttons or use keyboard arrows. Tap the bike icon to cycle and the basket to start an optional activity. Tap animals, crops, trees, nests and number or letter blocks. Parent settings use a simple arithmetic gate, not secure authentication. Voice depends on local device voices; visual instructions always appear.
+Built in plain JavaScript and Canvas. All graphics are drawn by code. School, market, and town are not included in this initial release. No personal information is sent or stored by the game. A hosting provider may retain standard access logs.
